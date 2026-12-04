@@ -15,7 +15,7 @@ http://204.12.221.218:8181/3m1080p/cctv10.m3u8
 http://69.30.245.50/live/cctv10.m3u8
 #EXTINF:-1 tvg-name="CCTV-10 备1 备1" tvg-logo="https://ding603237-cell.github.io/live/tv/CCTV10.png" group-title="央视频道",CCTV-10 备1 备1
 http://38.75.136.137:98/gslb/dsdqbv/cctv10hd.m3u8?auth=test20251009
-#EXTINF:-1 tvg-name="CCTV-10 备1 备1" tvg-logo="https://ding603237-cell.github.io/live/tv/CCTV10.png" group-title="央视频道",CCTV-10 备1 备1 备1
+#EXTINF:-1 tvg-name="CCTV-10 备1 备1 备1" tvg-logo="https://ding603237-cell.github.io/live/tv/CCTV10.png" group-title="央视频道",CCTV-10 备1 备1 备1
 http://74.91.26.218:82/live/cctv10hd.m3u8
 #EXTINF:-1 tvg-name="CCTV-11" tvg-logo="https://ding603237-cell.github.io/live/tv/CCTV11.png" group-title="央视频道",CCTV-11
 http://198.204.228.26/live/cctv11hd.m3u8
@@ -29,7 +29,7 @@ http://38.75.136.137:98/gslb/dsdqbv/cctv11hd.m3u8?auth=test20251009
 http://204.12.221.218:8181/3m1080p/cctv12.m3u8
 #EXTINF:-1 tvg-name="CCTV-12 备1" tvg-logo="https://ding603237-cell.github.io/live/tv/CCTV12.png" group-title="央视频道",CCTV-12 备1
 http://38.75.136.137:98/gslb/dsdqpub/cctv12hd.m3u8?auth=testpub
-#EXTINF:-1 tvg-name="CCTV-12 备1" tvg-logo="https://ding603237-cell.github.io/live/tv/CCTV12.png" group-title="央视频道",CCTV-12 备1 备1
+#EXTINF:-1 tvg-name="CCTV-12 备1 备1" tvg-logo="https://ding603237-cell.github.io/live/tv/CCTV12.png" group-title="央视频道",CCTV-12 备1 备1
 http://107.150.60.122/live/cctv12hd.m3u8
 #EXTINF:-1 tvg-name="CCTV-12 备2" tvg-logo="https://ding603237-cell.github.io/live/tv/CCTV12.png" group-title="央视频道",CCTV-12 备2
 http://74.91.26.218:82/live/cctv12hd.m3u8
@@ -107,8 +107,6 @@ http://38.75.136.137:98/gslb/dsdqpub/cctv4k.m3u8?auth=testpub
 http://173.208.212.130:8181/720p/cctv5.m3u8
 #EXTINF:-1 tvg-name="CCTV-5 备1" tvg-logo="https://ding603237-cell.github.io/live/tv/CCTV5.png" group-title="央视频道",CCTV-5 备1
 http://107.150.60.122/live/cctv5hd.m3u8
-#EXTINF:-1 tvg-name="CCTV-5 备1 备1" tvg-logo="https://ding603237-cell.github.io/live/tv/CCTV5.png" group-title="央视频道",CCTV-5 备1 备1
-http://207.56.13.146:81/cdnlive/cctv5.m3u8
 #EXTINF:-1 tvg-name="CCTV-5 备2" tvg-logo="https://ding603237-cell.github.io/live/tv/CCTV5.png" group-title="央视频道",CCTV-5 备2
 http://38.75.136.137:98/gslb/dsdqpub/cctv5p.m3u8?auth=testpub
 #EXTINF:-1 tvg-name="CCTV-5+" tvg-logo="https://ding603237-cell.github.io/live/tv/CCTV5+.png" group-title="央视频道",CCTV-5+
@@ -147,9 +145,7 @@ http://74.91.26.218:82/live/cctv8hd.m3u8
 http://198.204.228.26/live/cctv9hd.m3u8
 #EXTINF:-1 tvg-name="CCTV-9 备1" tvg-logo="https://ding603237-cell.github.io/live/tv/CCTV9.png" group-title="央视频道",CCTV-9 备1
 http://107.150.60.122/live/cctv9hd.m3u8
-#EXTINF:-1 tvg-name="CCTV-9 备1 备1" tvg-logo="https://ding603237-cell.github.io/live/tv/CCTV9.png" group-title="央视频道",CCTV-9 备1 备1
-http://192.151.150.154/live/cctv9hd.m3u8
-#EXTINF:-1 tvg-name="CCTV-9 备1 备1" tvg-logo="https://ding603237-cell.github.io/live/tv/CCTV9.png" group-title="央视频道",CCTV-9 备1 备1 备1
+#EXTINF:-1 tvg-name="CCTV-9 备1 备1 备1" tvg-logo="https://ding603237-cell.github.io/live/tv/CCTV9.png" group-title="央视频道",CCTV-9 备1 备1 备1
 http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv9hd
 #EXTINF:-1 tvg-name="CCTV-9 备2" tvg-logo="https://ding603237-cell.github.io/live/tv/CCTV9.png" group-title="央视频道",CCTV-9 备2
 http://74.91.26.218:82/live/cctv9hd.m3u8
@@ -325,9 +321,9 @@ http://112.27.5.218:9901/tsfile/live/faacts/0138_1.m3u8?key=txiptv&playlive=1&au
 http://38.75.136.137:98/gslb/dsdqpub/jxwshd.m3u8?auth=testpub
 #EXTINF:-1 tvg-name="河北卫视" tvg-logo="https://ding603237-cell.github.io/live/tv/河北卫视.png" group-title="卫视频道",河北卫视
 http://38.75.136.137:98/gslb/dsdqpub/hewshd.m3u8?auth=testpub
-#EXTINF:-1 tvg-name="河北卫视" tvg-logo="https://ding603237-cell.github.io/live/tv/河北卫视.png" group-title="卫视频道",河北卫视 备1
-http://204.12.221.218:8181/3m1080p/hews.m3u8
 #EXTINF:-1 tvg-name="河北卫视 备1" tvg-logo="https://ding603237-cell.github.io/live/tv/河北卫视.png" group-title="卫视频道",河北卫视 备1
+http://204.12.221.218:8181/3m1080p/hews.m3u8
+#EXTINF:-1 tvg-name="河北卫视 备1" tvg-logo="https://ding603237-cell.github.io/live/tv/河北卫视.png" group-title="卫视频道",河北卫视 备1 备1
 http://63.141.230.178:82/gslb/zbdq5.m3u8?id=hewshd
 #EXTINF:-1 tvg-name="河北卫视 备1 备1 备1" tvg-logo="https://i.imgur.com/Z5Ppzbi.png" group-title="卫视频道",河北卫视 备1 备1 备1
 https://event.pull.hebtv.com/live/live101.m3u8
@@ -335,10 +331,10 @@ https://event.pull.hebtv.com/live/live101.m3u8
 http://120.76.248.139/live/bfgd/4200000108.m3u8
 #EXTINF:-1 tvg-name="河南卫视" tvg-logo="https://ding603237-cell.github.io/live/tv/河南卫视.png" group-title="卫视频道",河南卫视
 http://107.150.60.122/live/hawshd.m3u8
-#EXTINF:-1 tvg-name="河南卫视" tvg-logo="https://ding603237-cell.github.io/live/tv/河南卫视.png" group-title="卫视频道",河南卫视 备1
-http://173.208.212.130:8181/720p/haws.m3u8
 #EXTINF:-1 tvg-name="河南卫视 备1" tvg-logo="https://ding603237-cell.github.io/live/tv/河南卫视.png" group-title="卫视频道",河南卫视 备1
 http://63.141.230.178:82/gslb/zbdq5.m3u8?id=hawshd
+#EXTINF:-1 tvg-name="河南卫视 备1" tvg-logo="https://ding603237-cell.github.io/live/tv/河南卫视.png" group-title="卫视频道",河南卫视 备1 备1
+http://173.208.212.130:8181/720p/haws.m3u8
 #EXTINF:-1 tvg-name="浙江卫视" tvg-logo="https://ding603237-cell.github.io/live/tv/浙江卫视.png" group-title="卫视频道",浙江卫视
 http://63.141.230.178:82/gslb/zbdq5.m3u8?id=zjwshd
 #EXTINF:-1 tvg-name="浙江卫视 备1" tvg-logo="https://ding603237-cell.github.io/live/tv/浙江卫视.png" group-title="卫视频道",浙江卫视 备1
@@ -430,6 +426,8 @@ http://107.150.60.122/live/qhws.m3u8
 #EXTINF:-1 tvg-name="青海卫视 备2" tvg-logo="https://ding603237-cell.github.io/live/tv/青海卫视.png" group-title="卫视频道",青海卫视 备2
 http://120.76.248.139/live/bfgd/4200000111.m3u8
 #EXTINF:-1 tvg-name="黑龙江卫视" tvg-logo="https://ding603237-cell.github.io/live/tv/黑龙江卫视.png" group-title="卫视频道",黑龙江卫视
+http://38.75.136.137:98/gslb/dsdqpub/hljwshd.m3u8?auth=testpub
+#EXTINF:-1 tvg-name="黑龙江卫视" tvg-logo="https://ding603237-cell.github.io/live/tv/黑龙江卫视.png" group-title="卫视频道",黑龙江卫视 备1
 http://198.204.228.26/live/hljwshd.m3u8
 #EXTINF:-1 tvg-name="黑龙江卫视 备1" tvg-logo="https://ding603237-cell.github.io/live/tv/黑龙江卫视.png" group-title="卫视频道",黑龙江卫视 备1
 http://107.150.60.122/live/hljwshd.m3u8
@@ -567,8 +565,6 @@ http://107.150.60.122/live/gxxw.m3u8
 http://192.151.150.154/live/gxxw.m3u8
 #EXTINF:-1 tvg-name="灌阳新闻综合" group-title="广西频道",灌阳新闻综合
 https://ls.qingting.fm/live/5043/64k.m3u8
-#EXTINF:-1 tvg-name="伊犁维吾尔" group-title="新疆频道",伊犁维吾尔
-http://110.153.180.106:55555/out_2/index.m3u8
 #EXTINF:-1 tvg-name="南京少儿" group-title="江苏频道",南京少儿
 http://nklive.nbs.cn/hls/e0981f3f-1a20-4a59-b8d1-17feb83a4610/index.m3u8
 #EXTINF:-1 tvg-name="南京教科" group-title="江苏频道",南京教科
@@ -581,8 +577,6 @@ http://live.xysrmt.cn/xwzh/sd/live.m3u8?zjiangsd"
 http://live.xysrmt.cn/shpd/sd/live.m3u8?zjiangsd
 #EXTINF:-1 tvg-name="沭阳综合" group-title="江苏频道",沭阳综合
 http://shuyang-tv-hls.cm.jstv.com/shuyang-tv/shuyangzh.m3u8
-#EXTINF:-1 tvg-name="涟水电视台综合" group-title="江苏频道",涟水电视台综合
-https://lianshui-tv-hls.cm.jstv.com:443/lianshui-tv/lsxw.m3u8
 #EXTINF:-1 tvg-name="涟水电视台综合 备1" group-title="江苏频道",涟水电视台综合 备1
 http://lianshui-tv-hls.cm.jstv.com/lianshui-tv/lsxw.m3u8?zjiangsd
 #EXTINF:-1 tvg-name="涟水电视台综合 备4" group-title="江苏频道",涟水电视台综合 备4
@@ -897,8 +891,6 @@ http://38.64.72.148:80/hls/modn/list/2013/chunklist1.m3u8
 https://epg.pw/stream/5f16dc7fc8aaaed3205516c63e4a8c24bca9dbba1181684244729cf574505b0e.m3u8
 #EXTINF:-1 tvg-name="纬来体育" group-title="🌊港·澳·台",纬来体育
 https://epg.pw/stream/8855a9936e37e608a0ec8a014cce1673dee9c5d68d560da376cc92e5edef2b25.m3u8
-#EXTINF:-1 tvg-name="纬来体育 备1" group-title="🌊港·澳·台",纬来体育 备1
-https://epg.pw/stream/ab6df63b64d0cc44a1f4f029ed847a26fa54a7aebd455578fb05a63f02c22f4b.m3u8
 #EXTINF:-1 tvg-name="纬来体育 备2" group-title="🌊港·澳·台",纬来体育 备2
 https://epg.pw/stream/4f18dfe0593db5c686eb64ae8edaf2a9202d4d46bdc9bbde2cee27708e12ea01.m3u8
 #EXTINF:-1 tvg-name="翡翠台" tvg-logo="https://ding603237-cell.github.io/live/tv/翡翠台.png" group-title="🌊港·澳·台",翡翠台
@@ -969,8 +961,6 @@ https://live.264788.xyz/channel/bingqikeji?streamid=530cb4e58bbc48b7fc26f5e0a2e4
 https://live.264788.xyz/channel/bingqikeji?streamid=6fc55a0966bdad1e1cdf39a4d37dd776&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk
 #EXTINF:-1 tvg-name="兵器科技 备2" tvg-logo="https://ding603237-cell.github.io/live/tv/兵器科技.png" group-title="💰央视付费频道",兵器科技 备2
 http://38.75.136.137:98/gslb/dsdqpub/gfjs.m3u8?auth=testpub
-#EXTINF:-1 tvg-name="兵器科技 备3" tvg-logo="https://ding603237-cell.github.io/live/tv/兵器科技.png" group-title="💰央视付费频道",兵器科技 备3
-http://207.56.13.146:81/cdnlive/gfjs.m3u8
 #EXTINF:-1 tvg-name="兵器科技 备4" tvg-logo="https://ding603237-cell.github.io/live/tv/兵器科技.png" group-title="💰央视付费频道",兵器科技 备4
 http://63.141.230.178:82/gslb/zbdq5.m3u8?id=gfjs
 #EXTINF:-1 tvg-name="央视台球 备1" tvg-logo="https://ding603237-cell.github.io/live/tv/央视台球.png" group-title="💰央视付费频道",央视台球 备1
