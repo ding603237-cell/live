@@ -505,12 +505,12 @@ http://cdn2.163189.xyz/live/gdzj/stream.m3u8
 http://38.75.136.137:98/gslb/dsdqpub/gdzj.m3u8?auth=testpub
 #EXTINF:-1 tvg-name="广州综合" tvg-logo="https://ding603237-cell.github.io/live/tv/广州综合.png" group-title="广东频道",广州综合
 https://tencentplay.gztv.com/live/zonghes.m3u8?txSecret=439b0fd2cf766b363c93a59cbcbe1370&txTime=18d00acf488
-#EXTINF:-1 tvg-name="广州综合" tvg-logo="https://ding603237-cell.github.io/live/tv/广州综合.png" group-title="广东频道",广州综合 备1
+#EXTINF:-1 tvg-name="广州综合 备1" tvg-logo="https://ding603237-cell.github.io/live/tv/广州综合.png" group-title="广东频道",广州综合 备1
 https://tencentplay.gztv.com/live/zonghes.m3u8?txSecret=f0147ae6453a80f5989f382368b72aad&txTime=18d00acf487
-#EXTINF:-1 tvg-name="广州综合" tvg-logo="https://ding603237-cell.github.io/live/tv/广州综合.png" group-title="广东频道",广州综合 备2
-https://tencentplaybusiness.gztv.com/live/zonghes.m3u8
 #EXTINF:-1 tvg-name="广州综合 备1 备1" tvg-logo="https://ding603237-cell.github.io/live/tv/广州综合.png" group-title="广东频道",广州综合 备1 备1
 http://tencentplay.gztv.com/live/zonghes.m3u8?txSecret=c8dbe86d6f86eb1a21999ab479fd5667&txTime=18d3c4690e8
+#EXTINF:-1 tvg-name="广州综合 备2" tvg-logo="https://ding603237-cell.github.io/live/tv/广州综合.png" group-title="广东频道",广州综合 备2
+https://tencentplaybusiness.gztv.com/live/zonghes.m3u8
 #EXTINF:-1 tvg-name="广州综合 备4" tvg-logo="https://ding603237-cell.github.io/live/tv/广州综合.png" group-title="广东频道",广州综合 备4
 http://r.jdshipin.com/iR6Gq
 #EXTINF:-1 tvg-name="南宁影视娱乐" tvg-logo="https://ding603237-cell.github.io/live/tv/南宁影视娱乐.png" group-title="广西频道",南宁影视娱乐
