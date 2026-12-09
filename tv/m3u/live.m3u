@@ -9,6 +9,8 @@ http://38.75.136.137:98/gslb/dsdqbv/cctv1hd.m3u8?auth=test20251009
 http://74.91.26.218:82/live/cctv1hd.m3u8
 #EXTINF:-1 tvg-name="CCTV-1 备2 备1" tvg-logo="https://ding603237-cell.github.io/live/tv/CCTV1.png" group-title="央视频道",CCTV-1 备2 备1
 http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv1hd
+#EXTINF:-1 tvg-name="CCTV-10" tvg-logo="https://ding603237-cell.github.io/live/tv/CCTV10.png" group-title="央视频道",CCTV-10
+http://204.12.221.218:8181/3m1080p/cctv10.m3u8
 #EXTINF:-1 tvg-name="CCTV-10 备1 备1" tvg-logo="https://ding603237-cell.github.io/live/tv/CCTV10.png" group-title="央视频道",CCTV-10 备1 备1
 http://38.75.136.137:98/gslb/dsdqbv/cctv10hd.m3u8?auth=test20251009
 #EXTINF:-1 tvg-name="CCTV-10 备1 备1 备1" tvg-logo="https://ding603237-cell.github.io/live/tv/CCTV10.png" group-title="央视频道",CCTV-10 备1 备1 备1
@@ -97,8 +99,6 @@ http://38.75.136.137:98/gslb/dsdqpub/cctv4k.m3u8?auth=testpub
 http://107.150.60.122/live/cctv5hd.m3u8
 #EXTINF:-1 tvg-name="CCTV-5 备2" tvg-logo="https://ding603237-cell.github.io/live/tv/CCTV5.png" group-title="央视频道",CCTV-5 备2
 http://38.75.136.137:98/gslb/dsdqpub/cctv5p.m3u8?auth=testpub
-#EXTINF:-1 tvg-name="CCTV-5+" tvg-logo="https://ding603237-cell.github.io/live/tv/CCTV5+.png" group-title="央视频道",CCTV-5+
-http://223.78.65.165:9901/tsfile/live/0006_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="CCTV-5+ 备1" tvg-logo="https://ding603237-cell.github.io/live/tv/CCTV5+.png" group-title="央视频道",CCTV-5+ 备1
 http://38.75.136.137:98/gslb/dsdqbv/cctv5p.m3u8?auth=test20251009
 #EXTINF:-1 tvg-name="CCTV-5+ 备1 备1" tvg-logo="https://ding603237-cell.github.io/live/tv/CCTV5+.png" group-title="央视频道",CCTV-5+ 备1 备1
@@ -632,6 +632,8 @@ http://l.cztvcloud.com/channels/lantian/SXqingyuan1/720p.m3u8
 #EXTINF:-1 tvg-name="庆元综合 备2" group-title="浙江频道",庆元综合 备2
 http://l.cztvcloud.com/channels/lantian/SXqingyuan1/720p.m3u8?fbl=
 #EXTINF:-1 tvg-name="开化国家公园" group-title="浙江频道",开化国家公园
+http://l.cztvcloud.com/channels/lantian/SXkaihua2/720p.m3u8?zzhed#http://l.cztvcloud.com/channels/lantian/SXkaihua2/720p.m3u8zzhed#http://l.cztvcloud.com/channels/lantian/SXkaihua2/720p.m3u8
+#EXTINF:-1 tvg-name="开化国家公园" group-title="浙江频道",开化国家公园 备1
 http://l.cztvcloud.com/channels/lantian/SXkaihua2/720p.m3u8zzhed
 #EXTINF:-1 tvg-name="开化国家公园 备1" group-title="浙江频道",开化国家公园 备1
 http://l.cztvcloud.com/channels/lantian/SXkaihua2/720p.m3u8?zzhed
