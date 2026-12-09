@@ -93,6 +93,8 @@ http://107.150.60.122/live/cctv4hd.m3u8
 http://173.208.212.130:8181/1080p/cctv4.m3u8
 #EXTINF:-1 tvg-name="CCTV-4 备4" tvg-logo="https://ding603237-cell.github.io/live/tv/CCTV4.png" group-title="央视频道",CCTV-4 备4
 http://38.75.136.137:98/gslb/dsdqpub/cctv4k.m3u8?auth=testpub
+#EXTINF:-1 tvg-name="CCTV-5" tvg-logo="https://ding603237-cell.github.io/live/tv/CCTV5.png" group-title="央视频道",CCTV-5
+http://173.208.212.130:8181/720p/cctv5.m3u8
 #EXTINF:-1 tvg-name="CCTV-5 备1" tvg-logo="https://ding603237-cell.github.io/live/tv/CCTV5.png" group-title="央视频道",CCTV-5 备1
 http://107.150.60.122/live/cctv5hd.m3u8
 #EXTINF:-1 tvg-name="CCTV-5 备2" tvg-logo="https://ding603237-cell.github.io/live/tv/CCTV5.png" group-title="央视频道",CCTV-5 备2
@@ -111,8 +113,6 @@ http://198.204.240.250:82/live/cctv6.m3u8
 http://74.91.26.218:82/live/cctv6hd.m3u8
 #EXTINF:-1 tvg-name="CCTV-6 备1 备1 备1 备1" tvg-logo="https://ding603237-cell.github.io/live/tv/CCTV6.png" group-title="央视频道",CCTV-6 备1 备1 备1 备1
 http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv6hd
-#EXTINF:-1 tvg-name="CCTV-7" tvg-logo="https://ding603237-cell.github.io/live/tv/CCTV7.png" group-title="央视频道",CCTV-7
-http://69.30.245.50/live/cctv7.m3u8
 #EXTINF:-1 tvg-name="CCTV-7 备1" tvg-logo="https://ding603237-cell.github.io/live/tv/CCTV7.png" group-title="央视频道",CCTV-7 备1
 http://74.91.26.218:82/live/cctv7hd.m3u8
 #EXTINF:-1 tvg-name="CCTV-7 备1 备1 备1" tvg-logo="https://ding603237-cell.github.io/live/tv/CCTV7.png" group-title="央视频道",CCTV-7 备1 备1 备1
@@ -409,6 +409,8 @@ http://63.141.230.178:82/gslb/zbdq5.m3u8?id=qhws
 http://107.150.60.122/live/qhws.m3u8
 #EXTINF:-1 tvg-name="青海卫视 备2" tvg-logo="https://ding603237-cell.github.io/live/tv/青海卫视.png" group-title="卫视频道",青海卫视 备2
 http://120.76.248.139/live/bfgd/4200000111.m3u8
+#EXTINF:-1 tvg-name="黑龙江卫视" tvg-logo="https://ding603237-cell.github.io/live/tv/黑龙江卫视.png" group-title="卫视频道",黑龙江卫视
+http://198.204.228.26/live/hljwshd.m3u8
 #EXTINF:-1 tvg-name="黑龙江卫视 备1" tvg-logo="https://ding603237-cell.github.io/live/tv/黑龙江卫视.png" group-title="卫视频道",黑龙江卫视 备1
 http://38.75.136.137:98/gslb/dsdqpub/hljwshd.m3u8?auth=testpub
 #EXTINF:-1 tvg-name="黑龙江卫视 备1 备1" tvg-logo="https://ding603237-cell.github.io/live/tv/黑龙江卫视.png" group-title="卫视频道",黑龙江卫视 备1 备1
