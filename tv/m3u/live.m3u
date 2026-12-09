@@ -127,6 +127,8 @@ http://69.30.245.50/live/cctv8.m3u8
 http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv8k
 #EXTINF:-1 tvg-name="CCTV-8 备1 备1 备1" tvg-logo="https://ding603237-cell.github.io/live/tv/CCTV8.png" group-title="央视频道",CCTV-8 备1 备1 备1
 http://74.91.26.218:82/live/cctv8hd.m3u8
+#EXTINF:-1 tvg-name="CCTV-9" tvg-logo="https://ding603237-cell.github.io/live/tv/CCTV9.png" group-title="央视频道",CCTV-9
+http://198.204.228.26/live/cctv9hd.m3u8
 #EXTINF:-1 tvg-name="CCTV-9 备1" tvg-logo="https://ding603237-cell.github.io/live/tv/CCTV9.png" group-title="央视频道",CCTV-9 备1
 http://192.151.150.154/live/cctv9hd.m3u8
 #EXTINF:-1 tvg-name="CCTV-9 备1 备1" tvg-logo="https://ding603237-cell.github.io/live/tv/CCTV9.png" group-title="央视频道",CCTV-9 备1 备1
