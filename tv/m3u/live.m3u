@@ -317,8 +317,6 @@ http://63.141.230.178:82/gslb/zbdq5.m3u8?id=jxwshd
 https://live.264788.xyz/channel/jiangxiweishi?streamid=555198f31caa33506ac6abb70d788959&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk
 #EXTINF:-1 tvg-name="江西卫视 备2" tvg-logo="https://ding603237-cell.github.io/live/tv/江西卫视.png" group-title="卫视频道",江西卫视 备2
 http://107.150.60.122/live/jxwshd.m3u8
-#EXTINF:-1 tvg-name="江西卫视 备3" tvg-logo="https://ding603237-cell.github.io/live/tv/江西卫视.png" group-title="卫视频道",江西卫视 备3
-http://112.27.5.218:9901/tsfile/live/faacts/0138_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="河北卫视 备1" tvg-logo="https://ding603237-cell.github.io/live/tv/河北卫视.png" group-title="卫视频道",河北卫视 备1
 http://38.75.136.137:98/gslb/dsdqpub/hewshd.m3u8?auth=testpub
 #EXTINF:-1 tvg-name="河北卫视 备1 备1" tvg-logo="https://ding603237-cell.github.io/live/tv/河北卫视.png" group-title="卫视频道",河北卫视 备1 备1
@@ -375,11 +373,9 @@ http://38.75.136.137:98/gslb/dsdqpub/gswshd.m3u8?auth=testpub
 http://63.141.230.178:82/gslb/zbdq5.m3u8?id=gswshd
 #EXTINF:-1 tvg-name="甘肃卫视 备2" tvg-logo="https://ding603237-cell.github.io/live/tv/甘肃卫视.png" group-title="卫视频道",甘肃卫视 备2
 http://120.76.248.139/live/bfgd/4200000119.m3u8
-#EXTINF:-1 tvg-name="西藏卫视" tvg-logo="https://ding603237-cell.github.io/live/tv/西藏卫视.png" group-title="卫视频道",西藏卫视
-http://112.27.5.218:9901/tsfile/live/0111_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="西藏卫视 备1" tvg-logo="https://ding603237-cell.github.io/live/tv/西藏卫视.png" group-title="卫视频道",西藏卫视 备1
 https://live.264788.xyz/channel/xizangweishi?streamid=4b4e8ea919f1cfd5e43deed1d1675251&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk
-#EXTINF:-1 tvg-name="西藏卫视 备1" tvg-logo="https://ding603237-cell.github.io/live/tv/西藏卫视.png" group-title="卫视频道",西藏卫视 备1 备1
+#EXTINF:-1 tvg-name="西藏卫视 备1 备1" tvg-logo="https://ding603237-cell.github.io/live/tv/西藏卫视.png" group-title="卫视频道",西藏卫视 备1 备1
 http://107.150.60.122/live/xzws.m3u8
 #EXTINF:-1 tvg-name="西藏卫视 备2" tvg-logo="https://ding603237-cell.github.io/live/tv/西藏卫视.png" group-title="卫视频道",西藏卫视 备2
 http://63.141.230.178:82/gslb/zbdq5.m3u8?id=xzws
@@ -423,8 +419,6 @@ http://63.141.230.178:82/gslb/zbdq5.m3u8?id=qhws
 http://107.150.60.122/live/qhws.m3u8
 #EXTINF:-1 tvg-name="青海卫视 备2" tvg-logo="https://ding603237-cell.github.io/live/tv/青海卫视.png" group-title="卫视频道",青海卫视 备2
 http://120.76.248.139/live/bfgd/4200000111.m3u8
-#EXTINF:-1 tvg-name="黑龙江卫视" tvg-logo="https://ding603237-cell.github.io/live/tv/黑龙江卫视.png" group-title="卫视频道",黑龙江卫视
-http://198.204.228.26/live/hljwshd.m3u8
 #EXTINF:-1 tvg-name="黑龙江卫视 备1" tvg-logo="https://ding603237-cell.github.io/live/tv/黑龙江卫视.png" group-title="卫视频道",黑龙江卫视 备1
 http://38.75.136.137:98/gslb/dsdqpub/hljwshd.m3u8?auth=testpub
 #EXTINF:-1 tvg-name="黑龙江卫视 备1 备1" tvg-logo="https://ding603237-cell.github.io/live/tv/黑龙江卫视.png" group-title="卫视频道",黑龙江卫视 备1 备1
@@ -503,8 +497,6 @@ http://107.150.60.122/live/nfws.m3u8
 http://38.75.136.137:98/gslb/dsdqpub/gdty.m3u8?auth=testpub
 #EXTINF:-1 tvg-name="广东新闻" tvg-logo="https://ding603237-cell.github.io/live/tv/广东新闻.png" group-title="广东频道",广东新闻
 http://38.75.136.137:98/gslb/dsdqpub/gdxw.m3u8?auth=testpub
-#EXTINF:-1 tvg-name="广东民生" tvg-logo="https://ding603237-cell.github.io/live/tv/广东民生.png" group-title="广东频道",广东民生
-http://38.75.136.137:98/gslb/dsdqpub/gdgga.m3u8?auth=testpub
 #EXTINF:-1 tvg-name="广东民生 备1" tvg-logo="https://ding603237-cell.github.io/live/tv/广东民生.png" group-title="广东频道",广东民生 备1
 http://38.75.136.137:98/gslb/dsdqpub/gdgg.m3u8?auth=testpub
 #EXTINF:-1 tvg-name="广东珠江" tvg-logo="https://ding603237-cell.github.io/live/tv/广东珠江.png" group-title="广东频道",广东珠江
